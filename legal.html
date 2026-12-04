@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dusk &amp; Us — Dokumenty Prawne / Legal</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23fde68a'/%3E%3Cstop offset='45%25' stop-color='%23fb7185'/%3E%3Cstop offset='100%25' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='%230d0a12'/%3E%3Cpath d='M56 17 A33 33 0 1 0 77 67 A28 28 0 1 1 56 17 Z' fill='url(%23g)'/%3E%3Ctext x='56' y='69' text-anchor='middle' font-family='Georgia,serif' font-size='52' fill='none' stroke='url(%23g)' stroke-width='3'%3E%26amp%3B%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #0d0a12;
+      --surface: #16121e;
+      --surface-soft: #1d1629;
+      --border: #2d243d;
+      --rose: #e11d48;
+      --rose-light: #fb7185;
+      --purple: #a855f7;
+      --purple-light: #d8b4fe;
+      --gold: #fbbf24;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --subtle: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(225, 29, 72, 0.14), transparent 36%),
+        radial-gradient(circle at 88% 15%, rgba(168, 85, 247, 0.14), transparent 38%);
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 18px 64px;
+    }
+
+    /* Header */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: #0d0a12;
+      border: 1px solid rgba(251, 113, 133, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(225, 29, 72, 0.25);
+    }
+
+    .brand-title {
+      font-size: 20px;
+      font-weight: 900;
+      letter-spacing: -0.3px;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      color: var(--rose-light);
+      text-transform: uppercase;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      padding: 4px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--subtle);
+      font-weight: 800;
+      font-size: 12.5px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--rose);
+      color: #ffffff;
+    }
+
+    /* Navigation Tabs */
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      background: var(--surface);
+      padding: 6px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .tab-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--subtle);
+      font-weight: 800;
+      font-size: 13px;
+      padding: 12px 10px;
+      border-radius: 13px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(225, 29, 72, 0.22), rgba(168, 85, 247, 0.22));
+      border-color: rgba(244, 63, 94, 0.45);
+      color: #ffffff;
+    }
+
+    /* Document Card */
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .doc-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(168, 85, 247, 0.14);
+      border: 1px solid rgba(192, 132, 252, 0.35);
+      color: var(--purple-light);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      border-radius: 4px;
+      background: linear-gradient(180deg, var(--rose-light), var(--purple));
+      flex-shrink: 0;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 14.5px;
+      margin-bottom: 12px;
+    }
+
+    ul, ol {
+      color: var(--muted);
+      font-size: 14.5px;
+      margin: 8px 0 16px 22px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    strong {
+      color: #ffffff;
+    }
+
+    .callout {
+      background: var(--surface-soft);
+      border: 1px solid rgba(244, 63, 94, 0.35);
+      border-left: 4px solid var(--rose);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+
+    .callout-purple {
+      border-color: rgba(168, 85, 247, 0.35);
+      border-left-color: var(--purple);
+    }
+
+    .callout-title {
+      font-size: 13px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--rose-light);
+      margin-bottom: 6px;
+    }
+
+    .callout-purple .callout-title {
+      color: var(--purple-light);
+    }
+
+    .placeholder {
+      display: inline-block;
+      background: rgba(251, 191, 36, 0.14);
+      border: 1px dashed rgba(251, 191, 36, 0.55);
+      color: #fde68a;
+      padding: 1px 7px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px;
+      font-size: 13.5px;
+    }
+
+    .data-table th,
+    .data-table td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .data-table th {
+      color: #ffffff;
+      font-weight: 800;
+      background: rgba(13, 10, 18, 0.55);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    .data-table td {
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--rose-light);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .section-view {
+      display: none;
+    }
+
+    .section-view.active {
+      display: block;
+    }
+
+    .footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--subtle);
+      font-size: 12.5px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 16px 12px 48px;
+      }
+      .doc-card {
+        padding: 22px 16px;
+        border-radius: 22px;
+      }
+      .tabs {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 23px;
+      }
+      .data-table {
+        display: block;
+        overflow-x: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- GÓRNY PASEK -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="42" height="42" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="duMoon" x1="10%" y1="10%" x2="90%" y2="90%">
+                <stop offset="0%" stop-color="#fde68a"/>
+                <stop offset="35%" stop-color="#a855f7"/>
+                <stop offset="72%" stop-color="#f43f5e"/>
+                <stop offset="100%" stop-color="#fbbf24"/>
+              </linearGradient>
+              <linearGradient id="duAmp" x1="80%" y1="10%" x2="20%" y2="90%">
+                <stop offset="0%" stop-color="#fde68a"/>
+                <stop offset="48%" stop-color="#fb7185"/>
+                <stop offset="100%" stop-color="#a855f7"/>
+              </linearGradient>
+            </defs>
+            <path d="M 55 17 A 33 33 0 1 0 79 66 A 27.5 27.5 0 1 1 55 17 Z" fill="url(#duMoon)" opacity="0.92"/>
+            <text x="56" y="70" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="56" fill="#0d0a12" stroke="url(#duAmp)" stroke-width="2.6">&amp;</text>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title" id="brand-title">Dusk &amp; Us</div>
+          <div class="brand-sub" id="brand-sub">Dokumenty prawne (18+)</div>
+        </div>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" id="btn-lang-pl" onclick="setLang('pl')">🇵🇱 Polski</button>
+        <button class="lang-btn" id="btn-lang-en" onclick="setLang('en')">🇬🇧 English</button>
+      </div>
+    </header>
+
+    <!-- ZAKŁADKI DOKUMENTÓW -->
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" id="tab-privacy" onclick="setTab('privacy')">Polityka Prywatności</button>
+      <button class="tab-btn" id="tab-terms" onclick="setTab('terms')">Regulamin</button>
+      <button class="tab-btn" id="tab-delete" onclick="setTab('delete')">Usuwanie Konta</button>
+    </nav>
+
+    <main class="doc-card">
+      <!-- ==================== POLSKI: POLITYKA PRYWATNOŚCI ==================== -->
+      <article class="section-view active" id="view-pl-privacy">
+        <div class="doc-meta">Wersja 1.0 • Ostatnia aktualizacja: 4 grudnia 2026</div>
+        <h1>Polityka Prywatności</h1>
+        <p class="lead">
+          Niniejsza Polityka Prywatności określa zasady przetwarzania i ochrony danych osobowych w aplikacji mobilnej
+          <strong>Dusk &amp; Us</strong>. Prywatność Twojej relacji jest naszym najwyższym priorytetem —
+          dane pary są dostępne wyłącznie dla dwóch połączonych ze sobą kont w prywatnym pokoju.
+        </p>
+
+        <h2>1. Administrator Danych i Kontakt</h2>
+        <p>
+          Administratorem Twoich danych osobowych w rozumieniu Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO) jest:
+        </p>
+        <ul>
+          <li><strong>Administrator:</strong> <span>Rafał Habina</span></li>
+          <li><strong>Adres:</strong> <span>Kraków, Polska</span></li>
+          <li><strong>Adres e-mail do spraw prywatności i RODO:</strong> <a href="mailto:duskandus.app@gmail.com">duskandus.app@gmail.com</a></li>
+        </ul>
+
+        <h2>2. Wyłącznie dla osób pełnoletnich (18+)</h2>
+        <p>
+          Aplikacja <strong>Dusk &amp; Us</strong> jest przeznaczona wyłącznie dla osób, które ukończyły <strong>18. rok życia</strong>.
+          Nie gromadzimy świadomie danych osobowych osób niepełnoletnich. Jeśli dowiesz się, że osoba poniżej 18. roku życia utworzyła konto,
+          skontaktuj się z nami pod adresem <a href="mailto:duskandus.app@gmail.com">duskandus.app@gmail.com</a>, a niezwłocznie usuniemy jej dane.
+        </p>
+
+        <h2>3. Jakie dane przetwarzamy i w jakim celu?</h2>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Kategoria danych</th>
+              <th>Zakres danych</th>
+              <th>Cel i podstawa prawna (RODO)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Dane konta</strong></td>
+              <td>Adres e-mail (przy rejestracji e-mail) lub anonimowy identyfikator UID (w trybie Gościa), przypisany identyfikator pokoju pary i rola.</td>
+              <td>Utworzenie konta, logowanie i połączenie telefonów pary (art. 6 ust. 1 lit. b RODO — wykonanie umowy).</td>
+            </tr>
+            <tr>
+              <td><strong>Treści w pokoju pary</strong></td>
+              <td>Imiona partnerów, data rocznicy, znaki zodiaku, Aura Dnia, Pytania Dnia, Liściki, Kalendarz, Zadania, Zdrapki, postępy gier w Sypialni, punkty XP, status aktywności online.</td>
+              <td>Synchronizacja przestrzeni pary w czasie rzeczywistym między dwoma urządzeniami (art. 6 ust. 1 lit. b RODO).</td>
+            </tr>
+            <tr>
+              <td><strong>Zdjęcia i awatary</strong></td>
+              <td>Zdjęcia przesyłane dobrowolnie przez użytkowników do zakładki Foto oraz zdjęcia awatarów (kompresowane przed wysyłką).</td>
+              <td>Przechowywanie i wyświetlanie galerii wyłącznie dla dwojga członków pokoju (art. 6 ust. 1 lit. b RODO oraz zgoda na dostęp do aparatu/galerii).</td>
+            </tr>
+            <tr>
+              <td><strong>Powiadomienia Push</strong></td>
+              <td>Techniczny token urządzenia (Expo Push Token / FCM) oraz preferencja języka i trybu dyskretnego powiadomień.</td>
+              <td>Dostarczanie powiadomień o aktywności partnera (art. 6 ust. 1 lit. a RODO — dobrowolna zgoda w systemie telefonu).</td>
+            </tr>
+            <tr>
+              <td><strong>Blokada PIN / Biometria</strong></td>
+              <td>Ustawienie blokady aplikacji oraz kod PIN przechowywane <strong>wyłącznie lokalnie na Twoim telefonie</strong>.</td>
+              <td>Ochrona dostępu do aplikacji na urządzeniu. <strong>Dane biometryczne (odcisk palca / FaceID) nigdy nie opuszczają Twojego telefonu</strong> i są obsługiwane wyłącznie przez system Android/iOS.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>4. Odbiorcy danych i dostawcy infrastruktury</h2>
+        <p>
+          Nie sprzedajemy, nie wynajmujemy i nie udostępniamy Twoich danych brokerom danych ani sieciom reklamowym.
+          Aby aplikacja mogła działać w chmurze, korzystamy wyłącznie z zaufanych podmiotów przetwarzających:
+        </p>
+        <ul>
+          <li><strong>Google Ireland Limited / Google LLC (Firebase):</strong> usługa logowania (Firebase Authentication), baza danych w czasie rzeczywistym (Cloud Firestore oraz Firebase Realtime Database dla statusu obecności), bezpieczny magazyn zdjęć (Firebase Storage) oraz dostarczanie powiadomień (Firebase Cloud Messaging).</li>
+          <li><strong>650 Industries, Inc. (Expo):</strong> techniczna usługa przekazywania powiadomień Push na urządzenia Android i iOS.</li>
+        </ul>
+        <p>
+          W związku z korzystaniem z infrastruktury globalnych dostawców dane mogą być przekazywane poza Europejski Obszar Gospodarczy (np. do USA)
+          na podstawie odpowiednich mechanizmów prawnych (ramy ochrony danych EU–US Data Privacy Framework oraz Standardowe Klauzule Umowne zatwierdzone przez Komisję Europejską).
+        </p>
+
+        <h2>5. Bezpieczeństwo i izolacja pokoju pary</h2>
+        <div class="callout callout-purple">
+          <div class="callout-title">Jak chronimy Waszą prywatność?</div>
+          <ul>
+            <li><strong>Limit 2 osób na pokój:</strong> Reguły bezpieczeństwa bazy danych i magazynu zdjęć (Firebase Security Rules) blokują dostęp każdemu spoza dwuosobowej listy członków pokoju.</li>
+            <li><strong>Jednorazowe kody parowania:</strong> 8-znakowe kody zaproszenia wygasają po 24 godzinach i są usuwane natychmiast po sparowaniu pary.</li>
+            <li><strong>Szyfrowanie:</strong> Cała komunikacja między aplikacją a serwerami odbywa się szyfrowanym połączeniem HTTPS/TLS, a dane na serwerach Google są szyfrowane w spoczynku.</li>
+            <li><strong>Tryb Dyskretnych Powiadomień:</strong> Możesz w każdej chwili ukryć treść powiadomień na ekranie blokady telefonu oraz włączyć blokadę PIN/biometrią.</li>
+          </ul>
+        </div>
+
+        <h2>6. Okres przechowywania danych</h2>
+        <p>
+          Twoje dane są przechowywane przez czas posiadania aktywnego konta i pokoju pary.
+          Zdjęcia usunięte przez Ciebie w zakładce Foto są usuwane z bazy danych oraz z magazynu Firebase Storage.
+          Po usunięciu konta w aplikacji dane uwierzytelniające, profil użytkownika, token powiadomień oraz Twój awatar są usuwane trwale i niezwłocznie.
+        </p>
+
+        <h2>7. Twoje prawa (RODO)</h2>
+        <p>Przysługuje Ci prawo do:</p>
+        <ul>
+          <li>dostępu do swoich danych oraz otrzymania ich kopii,</li>
+          <li>sprostowania (poprawiania) danych w dowolnym momencie w Ustawieniach aplikacji,</li>
+          <li>usunięcia konta i danych („prawo do bycia zapomnianym”) — bezpośrednio w aplikacji lub przez wiadomość e-mail,</li>
+          <li>ograniczenia przetwarzania oraz przenoszenia danych,</li>
+          <li>cofnięcia zgody na powiadomienia Push, dostęp do aparatu lub galerii w ustawieniach systemu telefonu,</li>
+          <li>wniesienia skargi do organu nadzorczego (w Polsce: Prezes Urzędu Ochrony Danych Osobowych — <strong>UODO</strong>).</li>
+        </ul>
+
+        <h2>8. Zmiany w Polityce Prywatności</h2>
+        <p>
+          W miarę rozwoju aplikacji (np. w przypadku dodania płatnych subskrypcji lub opcjonalnych funkcji opartych na sztucznej inteligencji)
+          niniejsza Polityka Prywatności zostanie odpowiednio zaktualizowana, a informacja o nowej wersji i dacie wejścia w życie pojawi się na tej stronie oraz w aplikacji.
+        </p>
+      </article>
+
+      <!-- ==================== POLSKI: REGULAMIN ==================== -->
+      <article class="section-view" id="view-pl-terms">
+        <div class="doc-meta">Wersja 1.0 • Ostatnia aktualizacja: 4 grudnia 2026</div>
+        <h1>Regulamin Świadczenia Usług</h1>
+        <p class="lead">
+          Korzystając z aplikacji mobilnej <strong>Dusk &amp; Us</strong>, akceptujesz poniższe zasady.
+          Dokument określa warunki korzystania z aplikacji dla pełnoletnich par oraz prawa i obowiązki Użytkownika i Usługodawcy.
+        </p>
+
+        <h2>1. Postanowienia ogólne</h2>
+        <p>
+          Usługodawcą udostępniającym aplikację <strong>Dusk &amp; Us</strong> jest <span>Rafał Habina</span>,
+          kontakt: <a href="mailto:duskandus.app@gmail.com">duskandus.app@gmail.com</a>.
+        </p>
+        <p>
+          Aplikacja służy do budowania prywatnej przestrzeni komunikacji, gier, wspomnień oraz rozrywki dla par.
+          Do pełnego działania aplikacji wymagany jest smartfon z systemem Android lub iOS oraz dostęp do internetu.
+        </p>
+
+        <h2>2. Wymóg pełnoletności (18+)</h2>
+        <div class="callout">
+          <div class="callout-title">Aplikacja wyłącznie dla dorosłych (18+)</div>
+          <p style="margin-bottom:0;">
+            Aplikacja zawiera zmysłowe treści w klimacie <em>dark romance</em>, w tym moduł Sypialni, Karty Intymności,
+            Dopasowanie Pragnień, Puszkę Pandory oraz E-book. Korzystając z aplikacji, oświadczasz, że masz ukończone
+            <strong>18 lat</strong> i świadomie wyrażasz chęć korzystania z treści dla dorosłych par.
+          </p>
+        </div>
+
+        <h2>3. Konto, Tryb Gościa i Pokój Pary</h2>
+        <ul>
+          <li>Użytkownik może korzystać z aplikacji po rejestracji konta (e-mail i hasło) lub w tymczasowym Trybie Gościa.</li>
+          <li><strong>Ważne dla Trybu Gościa:</strong> Wylogowanie się, usunięcie danych aplikacji lub zmiana telefonu w Trybie Gościa powoduje trwałą utratę dostępu do tego konta.</li>
+          <li>Pokój pary przeznaczony jest dla maksymalnie <strong>dwóch osób</strong> połączonych jednorazowym 8-znakowym kodem parowania.</li>
+          <li>Użytkownik zobowiązuje się do nieudostępniania swojego kodu parowania ani danych logowania osobom trzecim.</li>
+        </ul>
+
+        <h2>4. Charakter rozrywkowy i zasada pełnej zgody</h2>
+        <p>
+          Wszystkie gry, pytania, zdrapki, kupony, karty Dopasowania Pragnień oraz scenariusze Puszki Pandory mają charakter
+          <strong>wyłącznie rozrywkowy i inspirujący</strong>.
+        </p>
+        <ul>
+          <li>Żadne zadanie ani scenariusz w aplikacji nie jest obowiązkowe — zawsze decyduje obopólna, dobrowolna zgoda oraz komfort obu partnerów.</li>
+          <li>Aplikacja nie stanowi porady psychologicznej, terapeutycznej ani medycznej.</li>
+        </ul>
+
+        <h2>5. Treści Użytkownika i zakaz nadużyć</h2>
+        <p>
+          Użytkownik zachowuje pełne prawa do zamieszczanych przez siebie liścików, tekstów i zdjęć. Jednocześnie zobowiązuje się, że:
+        </p>
+        <ul>
+          <li>nie będzie przesyłać treści bezprawnych, naruszających prawa osób trzecich ani wizerunku osób bez ich zgody,</li>
+          <li>nie będzie podejmować prób obejścia zabezpieczeń technicznych aplikacji, bazy danych lub magazynu plików,</li>
+          <li>będzie korzystać z aplikacji wyłącznie w celach osobistych, niekomercyjnych.</li>
+        </ul>
+
+        <h2>6. Własność intelektualna</h2>
+        <p>
+          Kod aplikacji, szata graficzna, ikony, ilustracje, zestawy pytań, scenariuszy, kuponów oraz treść E-booka
+          (<em>„Cień na płótnie” / „Shadow on Canvas”</em>) stanowią własność intelektualną Usługodawcy i podlegają ochronie prawnej.
+          Kopiowanie, rozpowszechnianie lub komercyjne wykorzystywanie treści aplikacji bez zgody Usługodawcy jest zabronione.
+        </p>
+
+        <h2>7. Funkcje płatne i subskrypcje (jeśli są oferowane)</h2>
+        <p>
+          Podstawowa wersja aplikacji jest udostępniana bezpłatnie. W przypadku wprowadzenia płatnych planów subskrypcyjnych (np. PLUS/VIP),
+          wszelkie płatności, odnowienia, anulowanie subskrypcji oraz zwroty są obsługiwane wyłącznie za pośrednictwem odpowiedniego sklepu
+          (<strong>Google Play</strong> lub <strong>Apple App Store</strong>) zgodnie z ich regulaminami.
+        </p>
+
+        <h2>8. Usunięcie konta, reklamacje i prawo właściwe</h2>
+        <ul>
+          <li>Użytkownik może w każdej chwili rozłączyć pokój pary lub trwale usunąć swoje konto w Ustawieniach aplikacji (szczegóły w zakładce <strong>Usuwanie Konta</strong>).</li>
+          <li>Wszelkie pytania, zgłoszenia techniczne i reklamacje prosimy kierować na adres: <a href="mailto:duskandus.app@gmail.com">duskandus.app@gmail.com</a>. Odpowiadamy maksymalnie w ciągu 14 dni.</li>
+          <li>Prawem właściwym dla niniejszego Regulaminu jest prawo polskie, z zachowaniem bezwzględnie obowiązujących praw konsumentów wynikających z prawa Unii Europejskiej.</li>
+        </ul>
+      </article>
+
+      <!-- ==================== POLSKI: USUWANIE KONTA ==================== -->
+      <article class="section-view" id="view-pl-delete">
+        <div class="doc-meta">Zgodność z Google Play Data Safety i Apple App Store</div>
+        <h1>Usuwanie Konta i Danych</h1>
+        <p class="lead">
+          W każdej chwili masz pełną kontrolę nad swoim kontem w aplikacji <strong>Dusk &amp; Us</strong>.
+          Możesz trwale usunąć swoje konto samodzielnie w aplikacji w kilka sekund lub poprosić nas o jego usunięcie drogą mailową.
+        </p>
+
+        <h2>Opcja 1: Natychmiastowe usunięcie w aplikacji (Zalecane)</h2>
+        <ol>
+          <li>Otwórz aplikację <strong>Dusk &amp; Us</strong> na swoim telefonie.</li>
+          <li>Dotknij ikony <strong>Ustawień (koło zębate)</strong> w prawym górnym rogu ekranu.</li>
+          <li>Przewiń na dół i wybierz przycisk <strong>„Usuń konto i moje dane”</strong>.</li>
+          <li>Potwierdź operację. <em>(Ze względów bezpieczeństwa Firebase może wymagać świeżego logowania — w takim przypadku wyloguj się, zaloguj ponownie i kliknij przycisk jeszcze raz.)</em></li>
+        </ol>
+
+        <h2>Opcja 2: Usunięcie bez dostępu do aplikacji (E-mail)</h2>
+        <p>
+          Jeśli odinstalowałeś aplikację i nie chcesz instalować jej ponownie, wyślij wiadomość z adresu e-mail przypisanego do Twojego konta na adres:
+        </p>
+        <div class="callout">
+          <div class="callout-title">Zgłoszenie usunięcia konta</div>
+          <p style="margin-bottom:4px;"><strong>E-mail:</strong> <a href="mailto:duskandus.app@gmail.com">duskandus.app@gmail.com</a></p>
+          <p style="margin-bottom:0;"><strong>Temat wiadomości:</strong> Usunięcie konta — Dusk &amp; Us</p>
+        </div>
+        <p>
+          Twoje zgłoszenie zostanie zweryfikowane i zrealizowane niezwłocznie, nie później niż w ciągu <strong>14 dni</strong>,
+          a potwierdzenie usunięcia danych wyślemy w odpowiedzi zwrotnej.
+        </p>
+
+        <h2>Jakie dane są usuwane?</h2>
+        <ul>
+          <li><strong>Usuwane trwale i natychmiast:</strong> konto logowania (Firebase Auth), profil użytkownika (<code>users/{uid}</code>), przypisanie do pokoju pary, Twój token powiadomień Push, Twoje zdjęcie awatara w Firebase Storage, status obecności w Realtime Database oraz lokalne ustawienia (w tym blokada PIN).</li>
+          <li><strong>Dane współdzielonego pokoju pary:</strong> usunięcie Twojego konta automatycznie odpina Cię od pokoju pary, pozostawiając drugiej osobie dostęp do wspólnych notatek i galerii, dopóki ona również nie usunie pokoju/konta. Jeśli oboje partnerzy chcą trwale wykasować cały wspólny pokój wraz z całą historią zdjęć i liścików, wystarczy zaznaczyć to w wiadomości e-mail (wymagane potwierdzenie obu stron).</li>
+          <li><strong>Okres retencji:</strong> Po usunięciu nie przechowujemy żadnych kopii roboczych usuniętych kont ani zdjęć (z zastrzeżeniem krótkotrwałych logów technicznych infrastruktury Google Firebase, usuwanych automatycznie zgodnie z polityką Google).</li>
+        </ul>
+      </article>
+
+      <!-- ==================== ENGLISH: PRIVACY POLICY ==================== -->
+      <article class="section-view" id="view-en-privacy">
+        <div class="doc-meta">Version 1.0 • Last updated: December 4, 2026</div>
+        <h1>Privacy Policy</h1>
+        <p class="lead">
+          This Privacy Policy explains how personal data is collected, used, and protected in the mobile application
+          <strong>Dusk &amp; Us</strong>. The privacy of your relationship is our highest priority —
+          couple room data is strictly isolated and accessible only to the two linked accounts.
+        </p>
+
+        <h2>1. Data Controller &amp; Contact</h2>
+        <p>
+          The Data Controller responsible for processing personal data under the EU General Data Protection Regulation (GDPR) is:
+        </p>
+        <ul>
+          <li><strong>Controller:</strong> <span>Rafal Habina</span></li>
+          <li><strong>Location:</strong> <span>Krakow, Poland</span></li>
+          <li><strong>Privacy &amp; Support Email:</strong> <a href="mailto:duskandus.app@gmail.com">duskandus.app@gmail.com</a></li>
+        </ul>
+
+        <h2>2. Strictly for Adults (18+)</h2>
+        <p>
+          <strong>Dusk &amp; Us</strong> is intended exclusively for users who are at least <strong>18 years old</strong>.
+          We do not knowingly collect personal information from anyone under 18. If you believe a minor has created an account,
+          please contact us at <a href="mailto:duskandus.app@gmail.com">duskandus.app@gmail.com</a> and we will promptly delete all associated data.
+        </p>
+
+        <h2>3. Data We Collect &amp; Why</h2>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Data Category</th>
+              <th>What Is Stored</th>
+              <th>Purpose &amp; Legal Basis (GDPR)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Account Data</strong></td>
+              <td>Email address (for email sign-up) or anonymous UID (Guest Mode), assigned couple room ID, and partner role.</td>
+              <td>Account creation, authentication, and linking two partner devices (Art. 6(1)(b) GDPR — performance of a contract).</td>
+            </tr>
+            <tr>
+              <td><strong>Couple Space Content</strong></td>
+              <td>Partner display names, anniversary date, zodiac signs, Daily Aura, Daily Questions, Love Notes, Calendar dates, Tasks, Scratch Cards, Bedroom game progress, XP, and online presence status.</td>
+              <td>Real-time synchronization of your private couple space between two devices (Art. 6(1)(b) GDPR).</td>
+            </tr>
+            <tr>
+              <td><strong>Photos &amp; Avatars</strong></td>
+              <td>Photos voluntarily uploaded to the Photos gallery and optional avatar images (compressed prior to upload).</td>
+              <td>Storing and displaying shared memories exclusively to the two room members (Art. 6(1)(b) GDPR and device camera/gallery permission).</td>
+            </tr>
+            <tr>
+              <td><strong>Push Notifications</strong></td>
+              <td>Device push token (Expo Push Token / FCM), language preference, and Discreet Push preference.</td>
+              <td>Delivering activity alerts to your partner (Art. 6(1)(a) GDPR — optional device consent).</td>
+            </tr>
+            <tr>
+              <td><strong>PIN &amp; Biometric Lock</strong></td>
+              <td>Lock preference and PIN code stored <strong>locally on your device only</strong>.</td>
+              <td>Protecting access on your phone. <strong>Biometric data (FaceID / Fingerprint) never leaves your device</strong> and is handled solely by iOS/Android.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>4. Third-Party Infrastructure Providers</h2>
+        <p>
+          We never sell, rent, or share your personal data with data brokers or advertising networks.
+          To operate cloud sync and notifications, we rely solely on trusted infrastructure processors:
+        </p>
+        <ul>
+          <li><strong>Google Ireland Limited / Google LLC (Firebase):</strong> Firebase Authentication, Cloud Firestore, Firebase Realtime Database (for online presence), Firebase Storage for photos/avatars, and Firebase Cloud Messaging (FCM).</li>
+          <li><strong>650 Industries, Inc. (Expo):</strong> Technical relay service for delivering push notifications to iOS and Android devices.</li>
+        </ul>
+        <p>
+          Where data is processed outside the European Economic Area (e.g., in the United States), transfers are safeguarded under the
+          EU–US Data Privacy Framework and European Commission Standard Contractual Clauses (SCCs).
+        </p>
+
+        <h2>5. Security &amp; Couple Room Isolation</h2>
+        <div class="callout callout-purple">
+          <div class="callout-title">How We Protect Your Privacy</div>
+          <ul>
+            <li><strong>Hard 2-Member Limit:</strong> Database and Storage Security Rules strictly restrict access to the two authorized members of a couple room.</li>
+            <li><strong>One-Time Pairing Codes:</strong> 8-character invite codes expire after 24 hours and are automatically deleted immediately upon pairing.</li>
+            <li><strong>Encryption:</strong> All traffic is encrypted in transit via HTTPS/TLS, and data stored in Google Cloud / Firebase is encrypted at rest.</li>
+            <li><strong>Discreet Mode:</strong> You can enable Discreet Push Notifications to hide message details on your lock screen and secure the app with PIN/biometrics.</li>
+          </ul>
+        </div>
+
+        <h2>6. Data Retention</h2>
+        <p>
+          Your data is retained only for as long as your account remains active. Photos deleted inside the Photos tab are removed from both
+          Cloud Firestore and Firebase Storage. When you delete your account in the app, your authentication credentials, user profile,
+          push token, and avatar are permanently deleted without undue delay.
+        </p>
+
+        <h2>7. Your Privacy Rights</h2>
+        <p>Under GDPR and applicable privacy laws, you have the right to:</p>
+        <ul>
+          <li>access your personal data and request a copy,</li>
+          <li>correct or update your profile information anytime in Settings,</li>
+          <li>permanently delete your account and personal data directly inside the app or via email,</li>
+          <li>restrict processing or request data portability,</li>
+          <li>withdraw consent for push notifications, camera, or photo library access at any time in your phone's system settings,</li>
+          <li>lodge a complaint with your local data protection supervisory authority.</li>
+        </ul>
+
+        <h2>8. Updates to This Policy</h2>
+        <p>
+          As the app evolves (for example, if paid subscriptions or optional AI-powered features are introduced in future versions),
+          we will update this Privacy Policy accordingly and display the revised effective date on this page and inside the app.
+        </p>
+      </article>
+
+      <!-- ==================== ENGLISH: TERMS OF SERVICE ==================== -->
+      <article class="section-view" id="view-en-terms">
+        <div class="doc-meta">Version 1.0 • Last updated: December 4, 2026</div>
+        <h1>Terms of Service</h1>
+        <p class="lead">
+          By downloading or using <strong>Dusk &amp; Us</strong>, you agree to these Terms of Service.
+          Please read them carefully before creating an account or pairing with your partner.
+        </p>
+
+        <h2>1. About the Service</h2>
+        <p>
+          <strong>Dusk &amp; Us</strong> is provided by <span>Rafal Habina</span>,
+          contact: <a href="mailto:duskandus.app@gmail.com">duskandus.app@gmail.com</a>.
+          The application provides a private digital space, games, shared memories, and interactive features designed for adult couples.
+        </p>
+
+        <h2>2. Adults-Only Requirement (18+)</h2>
+        <div class="callout">
+          <div class="callout-title">Strictly for Users 18 and Older</div>
+          <p style="margin-bottom:0;">
+            The app features sensual <em>dark romance</em> content, including the Bedroom zone, Intimacy Cards, Desire Match,
+            Pandora's Box, and an interactive E-book. By using the app, you confirm that you are at least <strong>18 years of age</strong>
+            and legally permitted to access adult-oriented relationship content in your jurisdiction.
+          </p>
+        </div>
+
+        <h2>3. Accounts, Guest Mode &amp; Pairing</h2>
+        <ul>
+          <li>You may sign in using an email and password or try the app via temporary Guest Mode.</li>
+          <li><strong>Guest Mode Notice:</strong> Signing out, clearing app data, or switching devices while using Guest Mode permanently removes access to that guest profile.</li>
+          <li>Each private couple room supports a maximum of <strong>two members</strong> connected via a one-time 8-character invite code.</li>
+          <li>You are responsible for keeping your password and invite code confidential.</li>
+        </ul>
+
+        <h2>4. Entertainment &amp; Mutual Consent</h2>
+        <p>
+          All cards, scratch-offs, power coupons, Desire Match prompts, and Pandora's Box scenarios are provided strictly for
+          <strong>entertainment and inspiration between consenting adults</strong>.
+        </p>
+        <ul>
+          <li>Participation in any activity is 100% optional and must always be based on mutual consent and personal boundaries.</li>
+          <li>The app does not provide professional psychological, relationship therapy, or medical advice.</li>
+        </ul>
+
+        <h2>5. User Content &amp; Acceptable Use</h2>
+        <p>
+          You retain ownership of the notes, memories, and photos you upload. By using the app, you agree not to:
+        </p>
+        <ul>
+          <li>upload unlawful content or photos of anyone without their explicit consent,</li>
+          <li>attempt to bypass security rules, reverse engineer, or access rooms belonging to other couples,</li>
+          <li>use the app for commercial spam or any purpose other than private personal use.</li>
+        </ul>
+
+        <h2>6. Intellectual Property</h2>
+        <p>
+          All application code, visual design, custom illustrations, prompts, game mechanics, and the E-book
+          (<em>"Shadow on Canvas" / "Cień na płótnie"</em>) are the intellectual property of the Service Provider.
+          Unauthorized copying, redistribution, or commercial reproduction is strictly prohibited.
+        </p>
+
+        <h2>7. Subscriptions &amp; In-App Purchases (If Offered)</h2>
+        <p>
+          Core features are available free of charge. If optional paid subscriptions (e.g., PLUS/VIP) are introduced in the future,
+          billing, automatic renewal, cancellation, and refund requests will be managed exclusively by <strong>Google Play</strong>
+          or the <strong>Apple App Store</strong> according to their store policies.
+        </p>
+
+        <h2>8. Termination, Support &amp; Governing Law</h2>
+        <ul>
+          <li>You may unpair from a room or permanently delete your account at any time in Settings (see the <strong>Account Deletion</strong> tab).</li>
+          <li>For support or complaints, email us at <a href="mailto:duskandus.app@gmail.com">duskandus.app@gmail.com</a>. We respond within 14 days.</li>
+          <li>These Terms are governed by the laws of Poland, without affecting mandatory consumer protection rights under applicable EU or local laws.</li>
+        </ul>
+      </article>
+
+      <!-- ==================== ENGLISH: ACCOUNT DELETION ==================== -->
+      <article class="section-view" id="view-en-delete">
+        <div class="doc-meta">Google Play Data Safety &amp; Apple App Store Compliance</div>
+        <h1>Account &amp; Data Deletion</h1>
+        <p class="lead">
+          You remain in full control of your data in <strong>Dusk &amp; Us</strong>.
+          You can permanently delete your account directly inside the app in seconds, or submit an email request if you no longer have the app installed.
+        </p>
+
+        <h2>Option 1: Delete Immediately Inside the App (Recommended)</h2>
+        <ol>
+          <li>Open <strong>Dusk &amp; Us</strong> on your phone.</li>
+          <li>Tap the <strong>Settings (gear)</strong> icon in the top-right corner.</li>
+          <li>Scroll down and tap <strong>"Delete account &amp; my data"</strong>.</li>
+          <li>Confirm deletion. <em>(For security, Firebase requires a recent sign-in; if prompted, sign out, sign back in, and tap delete again.)</em></li>
+        </ol>
+
+        <h2>Option 2: Request Deletion by Email (Without the App)</h2>
+        <p>
+          If you have uninstalled the app, send a deletion request from the email address associated with your account to:
+        </p>
+        <div class="callout">
+          <div class="callout-title">Email Deletion Request</div>
+          <p style="margin-bottom:4px;"><strong>Email:</strong> <a href="mailto:duskandus.app@gmail.com">duskandus.app@gmail.com</a></p>
+          <p style="margin-bottom:0;"><strong>Subject:</strong> Account Deletion Request — Dusk &amp; Us</p>
+        </div>
+        <p>
+          We will verify your request and permanently delete your account within <strong>14 days</strong>, sending you a confirmation reply once completed.
+        </p>
+
+        <h2>What Data Is Deleted?</h2>
+        <ul>
+          <li><strong>Deleted permanently and immediately:</strong> your Firebase Authentication login account, your user profile document (<code>users/{uid}</code>), your couple room membership, your push notification token, your uploaded avatar image in Firebase Storage, your Realtime Database presence slot, and local device preferences (including PIN lock).</li>
+          <li><strong>Shared couple room data:</strong> deleting your account immediately removes you from the couple room while preserving shared notes/memories for your partner unless they also delete their account or unpair. If both partners wish to wipe the entire shared couple room and all shared photos/notes at once, please indicate this via email (confirmation from both partners is required).</li>
+          <li><strong>Retention period:</strong> No backup copies of deleted user profiles or deleted photos are kept by us (standard automated infrastructure logs may be temporarily retained by Google Cloud/Firebase per Google's retention policy).</li>
+        </ul>
+      </article>
+    </main>
+
+    <footer class="footer" id="footer-text">
+      © 2026 Dusk &amp; Us • Contact: <a href="mailto:duskandus.app@gmail.com">duskandus.app@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    const UI_STRINGS = {
+      pl: {
+        brandTitle: 'Dusk & Us',
+        brandSub: 'Dokumenty prawne (18+)',
+        tabPrivacy: 'Polityka Prywatności',
+        tabTerms: 'Regulamin',
+        tabDelete: 'Usuwanie Konta',
+        title: 'Dusk & Us — Polityka Prywatności i Regulamin'
+      },
+      en: {
+        brandTitle: 'Dusk & Us',
+        brandSub: 'Legal Documents (18+)',
+        tabPrivacy: 'Privacy Policy',
+        tabTerms: 'Terms of Service',
+        tabDelete: 'Account Deletion',
+        title: 'Dusk & Us — Privacy Policy & Terms of Service'
+      }
+    };
+
+    let currentLang = 'pl';
+    let currentTab = 'privacy';
+
+    function render() {
+      const str = UI_STRINGS[currentLang];
+      document.documentElement.lang = currentLang;
+      document.title = str.title;
+
+      document.getElementById('brand-title').textContent = str.brandTitle;
+      document.getElementById('brand-sub').textContent = str.brandSub;
+      document.getElementById('tab-privacy').textContent = str.tabPrivacy;
+      document.getElementById('tab-terms').textContent = str.tabTerms;
+      document.getElementById('tab-delete').textContent = str.tabDelete;
+
+      document.getElementById('btn-lang-pl').classList.toggle('active', currentLang === 'pl');
+      document.getElementById('btn-lang-en').classList.toggle('active', currentLang === 'en');
+
+      ['privacy', 'terms', 'delete'].forEach((tab) => {
+        document.getElementById('tab-' + tab).classList.toggle('active', currentTab === tab);
+      });
+
+      document.querySelectorAll('.section-view').forEach((el) => el.classList.remove('active'));
+      const activeEl = document.getElementById('view-' + currentLang + '-' + currentTab);
+      if (activeEl) activeEl.classList.add('active');
+    }
+
+    function setLang(lang) {
+      if (lang !== 'pl' && lang !== 'en') return;
+      currentLang = lang;
+      render();
+    }
+
+    function setTab(tab) {
+      if (!['privacy', 'terms', 'delete'].includes(tab)) return;
+      currentTab = tab;
+      if (history.replaceState) {
+        history.replaceState(null, '', '#' + tab);
+      } else {
+        window.location.hash = tab;
+      }
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function syncFromUrl() {
+      const params = new URLSearchParams(window.location.search);
+      const qLang = (params.get('lang') || '').toLowerCase();
+      if (qLang === 'en' || qLang === 'pl') {
+        currentLang = qLang;
+      } else {
+        const navLang = (navigator.language || 'pl').toLowerCase();
+        currentLang = navLang.startsWith('pl') ? 'pl' : 'en';
+      }
+
+      const rawHash = (window.location.hash || '').replace('#', '').toLowerCase();
+      if (rawHash === 'terms' || rawHash === 'regulamin') {
+        currentTab = 'terms';
+      } else if (rawHash === 'delete' || rawHash === 'delete-account' || rawHash === 'usuwanie-konta') {
+        currentTab = 'delete';
+      } else {
+        currentTab = 'privacy';
+      }
+
+      render();
+    }
+
+    window.addEventListener('hashchange', syncFromUrl);
+    syncFromUrl();
+  </script>
+</body>
+</html>
