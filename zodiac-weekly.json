@@ -1,0 +1,248 @@
+{
+"version": 1,
+"updatedAt": "2026-12-05",
+"overrides": {
+"2026-W53": {
+"themePl": "Tydzień Sylwestrowego Żaru ✨",
+"themeEn": "Week of Midnight Fire ✨",
+"luckyNightPl": "31 grudnia o północy",
+"luckyNightEn": "Dec 31 at midnight",
+"ritualPl": "Napiszcie przed północą po jednym wspólnym pragnieniu na nowy rok, przypieczętujcie je długim pocałunkiem i otwórzcie razem jedną kartę z Sypialni.",
+"ritualEn": "Before midnight, write one shared desire for the new year, seal it with a long kiss, and draw one card from the Bedroom together.",
+"elementTips": {
+"air_fire": { "pl": "W ten sylwestrowy tydzień Wasza energia przyciąga spojrzenia — pamiętajcie jednak o skradzionej chwili tylko dla dwojga.", "en": "This New Year’s week your energy turns heads — make sure to steal a private moment strictly for the two of you." },
+"fire_fire": { "pl": "Koniec roku należy do namiętności i wielkich obietnic — pozwólcie sobie na szampański wieczór bez zegarka.", "en": "Year’s end belongs to passion and bold promises — treat yourselves to a clock-free champagne night." },
+"earth_water": { "pl": "Największa magia czeka w cieple świec i cichej bliskości po północy, gdy opadnie cały zgiełk.", "en": "Your deepest magic waits in candlelight and quiet closeness after midnight once the noise fades." },
+"water_water": { "pl": "Emocje sięgają szczytu — powiedzcie sobie na głos wszystko, za co dziękujecie sobie w mijającym roku.", "en": "Emotions run deep — speak aloud everything you are grateful for in each other this past year." },
+"air_air": { "pl": "Noc pełna śmiechu, szampana i rozmów o marzeniach na nowy rok aż do świtu.", "en": "A night full of laughter, champagne, and dreaming aloud about the new year until dawn." },
+"earth_earth": { "pl": "Postawcie na jakość: dobre wino, miękka pościel i powolne wejście w nowy rok w swoich ramionach.", "en": "Focus on pure quality: fine wine, plush sheets, and entering the new year wrapped in each other." },
+"fire_water": { "pl": "Kontrast fajerwerków i cichej sypialni stworzy między Wami niesamowite napięcie.", "en": "The contrast of fireworks and a quiet bedroom creates electric tension between you." },
+"earth_fire": { "pl": "Ogień wymyśla szalony plan, Ziemia dba o detale — to będzie niezapomniany przełom roku.", "en": "Fire sparks the bold plan while Earth crafts the details — an unforgettable New Year’s night." },
+"air_water": { "pl": "Krótki, poetycki liścik przed północą wywoła u drugiej połówki prawdziwe motyle.", "en": "A short, poetic note before midnight will give your partner instant butterflies." },
+"air_earth": { "pl": "Połączcie sylwestrową zabawę z listą trzech miejsc, do których uciekniecie razem w nadchodzącym roku.", "en": "Pair your celebration with a list of three places you will escape to together next year." }
+}
+},
+"2027-W06": {
+"themePl": "Tydzień Walentynkowego Aksamitu 🌹",
+"themeEn": "Week of Valentine Velvet 🌹",
+"luckyNightPl": "14 lutego po zmierzchu",
+"luckyNightEn": "Feb 14 after dusk",
+"ritualPl": "Zero pośpiechu: kolacja przy jednej świecy, jedwabna opaska i wybór jednego wspólnego dopasowania z Dopasowania Pragnień.",
+"ritualEn": "Zero rush: dinner by a single candle, a silk blindfold, and fulfilling one mutual card from Desire Match.",
+"elementTips": {
+"air_fire": { "pl": "Walentynki pełne iskier — zaskoczcie się małym sekretem w trakcie kolacji.", "en": "A spark-filled Valentine’s week — surprise each other with a whispered secret over dinner." },
+"fire_fire": { "pl": "Temperatura rośnie z każdym dniem — ten tydzień aż prosi się o Kupon Władzy.", "en": "The heat rises daily — this week practically calls for redeeming a Power Coupon." },
+"earth_water": { "pl": "Zmysłowa kąpiel, ciepły olejek i powolne preludium będą w tym tygodniu strzałem w dziesiątkę.", "en": "A sensual bath, warm oil, and a slow-burn prelude are perfection this week." },
+"water_water": { "pl": "Ręcznie napisany list miłosny poruszy w tym tygodniu więcej niż jakikolwiek prezent.", "en": "A handwritten love letter will move your partner deeper than any store-bought gift." },
+"air_air": { "pl": "Zróbcie sobie prywatną randkę-niespodziankę bez zdradzania planu do ostatniej chwili.", "en": "Plan a secret blind date without revealing the destination until the last second." },
+"earth_earth": { "pl": "Luksusowy wieczór w domu: ulubione danie, dobre wino i długa noc pod kocem.", "en": "A luxurious night in: favorite food, fine wine, and an unhurried midnight embrace." },
+"fire_water": { "pl": "Klimat czystego dark romance — przygaście światła i pozwólcie prowadzić się zmysłom.", "en": "Pure dark-romance atmosphere — dim the lamps and let your senses take the lead." },
+"earth_fire": { "pl": "Połączcie zmysłowy masaż z odważną kartą z Sypialni — chemia sięgnie zenitu.", "en": "Pair a sensual massage with a bold Bedroom card — your chemistry peaks this week." },
+"air_water": { "pl": "Wieczorne czytanie E-booka na głos przy świecy rozbudzi wyobraźnię Was obojga.", "en": "Reading an E-book chapter aloud by candlelight will ignite both of your imaginations." },
+"air_earth": { "pl": "Mały, przemyślany gest w środku tygodnia rozbroi Twoją połówkę bardziej niż wielkie plany.", "en": "One thoughtful mid-week gesture will disarm your partner more than grand plans." }
+}
+}
+},
+"weeks": [
+{
+"id": 1,
+"themePl": "Tydzień Magnetycznego Napięcia",
+"themeEn": "Week of Magnetic Tension",
+"luckyNightPl": "Piątek po 21:00",
+"luckyNightEn": "Friday after 9 PM",
+"ritualPl": "Poświęćcie 15 minut wyłącznie na powolne pocałunki w szyję i obojczyki, odkładając telefony do drugiego pokoju.",
+"ritualEn": "Spend 15 minutes solely on slow kisses along neck and collarbones with phones left in another room.",
+"elementTips": {
+"air_fire": { "pl": "Jedna zaczepna wiadomość wysłana w południe rozgrzeje atmosferę na cały wieczór.", "en": "One teasing text at midday will heat up the atmosphere for the entire evening." },
+"fire_fire": { "pl": "Dajcie upust energii w Pojedynku Szczerości — wygrany przejmuje dziś koronę nocy.", "en": "Channel your fire into the Honesty Duel — tonight’s winner claims the crown." },
+"earth_water": { "pl": "Cisza i ciepły dotyk powiedzą w tym tygodniu więcej niż długie dyskusje.", "en": "Quiet stillness and warm touch will speak louder than words this week." },
+"water_water": { "pl": "Wasza intuicja jest w szczycie — zdradźcie sobie jedną cichą fantazję przy zgaszonym świetle.", "en": "Your intuition peaks — whisper one quiet fantasy in the dark." },
+"air_air": { "pl": "Zaskoczcie się nowym pomysłem z Zdrapek Miłości zamiast standardowego serialu.", "en": "Swap your usual series for a surprise card from Love Scratch Cards." },
+"earth_earth": { "pl": "Wspólne gotowanie przy kieliszku wina płynnie zamieni się w zmysłową noc.", "en": "Cooking together over red wine will effortlessly melt into a sensual night." },
+"fire_water": { "pl": "Powolne tempo na starcie sprawi, że finał wieczoru będzie podwójnie elektryzujący.", "en": "A slow start will make tonight’s climax twice as electric." },
+"earth_fire": { "pl": "Nie planujcie każdego detalu — pozwólcie sobie na jeden spontaniczny wieczór.", "en": "Skip the strict plan and let one spontaneous evening unfold." },
+"air_water": { "pl": "Wyślij Cichy Liścik dokładnie wtedy, gdy partner się go nie spodziewa.", "en": "Send a Secret Note at the exact moment your partner least expects it." },
+"air_earth": { "pl": "Połączcie długą rozmowę przy świecy z powolnym masażem ramion.", "en": "Combine late-night candlelight talk with a slow shoulder massage." }
+}
+},
+{
+"id": 2,
+"themePl": "Tydzień Aksamitnej Ciszy",
+"themeEn": "Week of Velvet Silence",
+"luckyNightPl": "Sobota o północy",
+"luckyNightEn": "Saturday at midnight",
+"ritualPl": "Zatańczcie wolny taniec w salonie przy jednej piosence bez mówienia ani jednego słowa — niech prowadzą dłonie.",
+"ritualEn": "Share a slow dance in the living room to one song without a single word — let your hands guide.",
+"elementTips": {
+"air_fire": { "pl": "Zwolnijcie na jeden wieczór: długa bliskość pod kocem naładuje Waszą iskrę na cały miesiąc.", "en": "Slow down for one night: deep closeness under one blanket recharges your spark." },
+"fire_fire": { "pl": "Zamiast spierać się o drobiazgi, zamieńcie napięcie w gorący pocałunek w progu.", "en": "Skip minor debates and turn that electric energy into a doorway kiss." },
+"earth_water": { "pl": "Idealny tydzień na wspólną kąpiel z pianą i aromatycznym olejkiem.", "en": "An ideal week for a shared steaming bubble bath with scented oil." },
+"water_water": { "pl": "Zróbcie sobie wieczór offline — tylko świece, herbata i dłoń na sercu.", "en": "Claim an offline evening — only candles, warm tea, and palms over hearts." },
+"air_air": { "pl": "Przetestujcie dwie minuty patrzenia sobie w oczy bez uśmiechu na siłę i bez słów.", "en": "Try two full minutes of unbroken eye contact without speaking." },
+"earth_earth": { "pl": "Przyjemność tkwi w detalach: świeża pościel, zapachowa świeca i późny niedzielny poranek.", "en": "Pleasure lives in details: crisp sheets, a scented candle, and a late Sunday morning." },
+"fire_water": { "pl": "Woda uspokaja, Ogień rozpala — zacznijcie od masażu, a skończcie na karcie Pikantnej.", "en": "Water soothes, Fire ignites — begin with a massage and end with a Spicy card." },
+"earth_fire": { "pl": "Doceniajcie małe gesty w ciągu dnia — wieczorem wrócą do Was ze zdwojoną czułością.", "en": "Notice small daytime gestures — they return tonight with double tenderness." },
+"air_water": { "pl": "W tym tygodniu szczególnie mocno zadziała na Was muzyka i szept tuż przy uchu.", "en": "Moody music and whispers beside the ear cast a strong spell this week." },
+"air_earth": { "pl": "Odłóżcie listę obowiązków o godzinę wcześniej i wybierzcie razem rozdział E-booka.", "en": "Drop the to-do list an hour early and read an E-book chapter together." }
+}
+},
+{
+"id": 3,
+"themePl": "Tydzień Odważnych Wyznań",
+"themeEn": "Week of Bold Confessions",
+"luckyNightPl": "Czwartek wieczorem",
+"luckyNightEn": "Thursday evening",
+"ritualPl": "Przesuńcie po 10 nowych kart w Dopasowaniu Pragnień — zobaczycie, jak wiele tajnych myśli macie wspólnych!",
+"ritualEn": "Swipe 10 fresh cards in Desire Match — discover how many secret thoughts you already share!",
+"elementTips": {
+"air_fire": { "pl": "Szczerość rozpala Was teraz najbardziej — zadaj pytanie, które chodzi Ci po głowie od dawna.", "en": "Honesty sparks you most right now — ask the bold question you’ve held back." },
+"fire_fire": { "pl": "Oboje macie ochotę na więcej — nie czekajcie z inicjatywą do weekendu.", "en": "You both crave more — don’t wait until the weekend to make the first move." },
+"earth_water": { "pl": "Zaufanie między Wami otwiera drzwi do nowego, głębszego poziomu bliskości.", "en": "The trust between you unlocks a deeper, more intimate chapter this week." },
+"water_water": { "pl": "Powiedz partnerowi dokładnie, jaki dotyk sprawia Ci największą przyjemność.", "en": "Tell your partner openly what kind of touch melts you fastest." },
+"air_air": { "pl": "Karty Głębokie rozkręcą dziś rozmowę, która przeciągnie się daleko za północ.", "en": "Deep Intimacy cards will spark a conversation lasting far past midnight." },
+"earth_earth": { "pl": "Złamcie jedną małą rutynę — spróbujcie przenieść wieczór do innego pokoju niż zwykle.", "en": "Break one tiny routine — move tonight’s candlelit mood into another room." },
+"fire_water": { "pl": "Zdradźcie sobie po jednym marzeniu na najbliższe pół roku przy kieliszku wina.", "en": "Share one dream for the next six months over a glass of red wine." },
+"earth_fire": { "pl": "Pochwal partnera prosto w oczy — szczery komplement zadziała dziś jak magnes.", "en": "Give an unfiltered, eye-to-eye compliment — it acts like a magnet tonight." },
+"air_water": { "pl": "Pytanie Dnia w ciemno przyniesie Wam w tym tygodniu zaskakująco czułą odpowiedź.", "en": "The Blind Daily Question brings a surprisingly tender reveal this week." },
+"air_earth": { "pl": "Wypiszcie w Kalendarzu datę Waszej kolejnej randki-niespodzianki.", "en": "Lock your next surprise date onto the shared Calendar this week." }
+}
+},
+{
+"id": 4,
+"themePl": "Tydzień Szronu i Żaru",
+"themeEn": "Week of Frost & Ember",
+"luckyNightPl": "Piątek w półmroku",
+"luckyNightEn": "Friday in twilight",
+"ritualPl": "Zabawa kontrastem: kostka lodu albo chłodny jedwab zestawione z gorącym oddechem i powolnym dotykiem dłoni.",
+"ritualEn": "Play with contrast: cool ice or chilled silk paired with heated breath and warm palms.",
+"elementTips": {
+"air_fire": { "pl": "Drobny flirt w miejscu publicznym rozgrzeje Was jeszcze przed powrotem do domu.", "en": "Subtle flirting while out together will turn up the heat before you even get home." },
+"fire_fire": { "pl": "Spróbujcie zasady cierpliwości: 10 minut tylko muśnięcia i szept bez przyspieszania.", "en": "Try the patience rule: 10 minutes of grazing touch and whispers without rushing." },
+"earth_water": { "pl": "Ciepły olejek i miękka opaska na oczy zamienią zwykły piątek w małe święto.", "en": "Warm oil and a soft blindfold turn an ordinary Friday into a private celebration." },
+"water_water": { "pl": "Długi prysznic we dwoje przy zgaszonym górnym świetle zmyje cały stres tygodnia.", "en": "A dim, shared warm shower washes away the entire week’s stress." },
+"air_air": { "pl": "Wprowadźcie element tajemnicy: karteczka z godziną spotkania zostawiona rano przy kawie.", "en": "Add mystery: leave a short note with tonight’s meeting hour beside the morning coffee." },
+"earth_earth": { "pl": "Zmysłowa degustacja czekolady lub owoców z zamkniętymi oczami obudzi wszystkie zmysły.", "en": "A blindfolded dark-chocolate and berry tasting awakens every sense." },
+"fire_water": { "pl": "To Wasz żywiołowy tydzień — kontrast gorąca i chłodu działa na Was hipnotyzująco.", "en": "This is your signature week — hot-and-cold contrasts feel hypnotic to both of you." },
+"earth_fire": { "pl": "Zamieńcie się rolami: osoba, która zwykle czeka, dziś przejmuje pełne prowadzenie.", "en": "Swap roles tonight: whoever usually waits takes full, confident command." },
+"air_water": { "pl": "Stwórzcie wspólną nocną playlistę 5 utworów wyłącznie do Waszej sypialni.", "en": "Build a 5-song midnight playlist reserved strictly for your bedroom." },
+"air_earth": { "pl": "Krótki wieczorny spacer w chłodzie i powrót pod ciepłą kołdrę to idealny duet.", "en": "A brisk evening walk followed by warming up under soft sheets is pure perfection." }
+}
+},
+{
+"id": 5,
+"themePl": "Tydzień Królewskiej Uwagi",
+"themeEn": "Week of Royal Devotion",
+"luckyNightPl": "Niedziela rano",
+"luckyNightEn": "Sunday morning",
+"ritualPl": "Każde z Was losuje lub realizuje jeden Kupon Władzy (albo spełnia jedno drobne życzenie z zakładki Zadania).",
+"ritualEn": "Draw or redeem one Power Coupon each (or fulfill one sweet request from the Tasks tab).",
+"elementTips": {
+"air_fire": { "pl": "Pokaż partnerowi, że dziś cały świat może poczekać — pełna uwaga bez zaglądania w telefon.", "en": "Show your partner the world can wait — undivided attention with zero phone glances." },
+"fire_fire": { "pl": "Rozpieszczajcie się na zmianę: 15 minut absolutnego oddania dla jednej osoby, potem rewanż.", "en": "Take turns pampering each other: 15 minutes of pure devotion, then switch." },
+"earth_water": { "pl": "Śniadanie do łóżka i kawa podana z uśmiechem ustawią magiczny nastrój na cały weekend.", "en": "Breakfast in bed and warm coffee set a magical tone for the entire weekend." },
+"water_water": { "pl": "Zapiszcie w Złotych Myślach jedno zdanie o tym, za co kochacie się dziś najmocniej.", "en": "Save one line in Golden Thoughts about what you adore most in each other today." },
+"air_air": { "pl": "Zróbcie mały turniej w grę dla dwojga o zmysłową nagrodę ustaloną przed startem.", "en": "Play a two-player game night with an alluring midnight prize agreed up front." },
+"earth_earth": { "pl": "Podarujcie sobie masaż stóp lub głowy po ciężkim dniu — cichy luksus bliskości.", "en": "Gift each other a slow scalp or foot massage after a long day." },
+"fire_water": { "pl": "Jeden gest troski w ciągu dnia otworzy wieczorem drzwi do niesamowitej pasji.", "en": "One tender gesture during the day opens the door to fierce passion tonight." },
+"earth_fire": { "pl": "Wspólne zdjęcie do galerii Foto zatrzyma ten tydzień na dłużej.", "en": "Snap a candid photo for Shared Moments to preserve this week’s glow." },
+"air_water": { "pl": "Wyślij partnerowi dzisiejszą Myśl Dnia — gwiazdy sprzyjają czułym słowom.", "en": "Send today’s Thought of the Day — the stars favor tender words." },
+"air_earth": { "pl": "Przejmij jeden codzienny obowiązek partnera bez pytania — wdzięczność Cię zaskoczy.", "en": "Quietly handle one of your partner’s chores — their warmth will surprise you." }
+}
+},
+{
+"id": 6,
+"themePl": "Tydzień Północnej Maskarady",
+"themeEn": "Week of Midnight Masquerade",
+"luckyNightPl": "Sobota po 22:00",
+"luckyNightEn": "Saturday after 10 PM",
+"ritualPl": "Ubierzcie się elegancko nawet na wieczór w domu i przez pierwsze 10 minut flirtujcie ze sobą jak nieznajomi w barze.",
+"ritualEn": "Dress up even for a night in and flirt for the first 10 minutes like strangers meeting at a hotel bar.",
+"elementTips": {
+"air_fire": { "pl": "Zabawa w odgrywanie ról obudzi między Wami świeżość jak na pierwszej randce.", "en": "A touch of playful roleplay brings back first-date electricity." },
+"fire_fire": { "pl": "Włączcie tryb Karty Zakrytej w Sypialni i podawajcie sobie telefon w blasku świec.", "en": "Switch on Hidden Card mode in the Bedroom and pass the phone by candlelight." },
+"earth_water": { "pl": "Zmysłowy strój i kropla ulubionych perfum zadziałają w ten weekend wyjątkowo mocno.", "en": "An alluring silhouette and a drop of favorite perfume cast a deep spell this weekend." },
+"water_water": { "pl": "Stwórzcie swój prywatny rytuał hasła, które oznacza: uciekamy dziś wcześnie do sypialni.", "en": "Invent a secret codeword that means: we are escaping to the bedroom early tonight." },
+"air_air": { "pl": "Wymyślcie sobie nowe imiona na jedną kolację i zobaczcie, dokąd poprowadzi Was flirt.", "en": "Pick brand-new names for one dinner and see where the banter leads." },
+"earth_earth": { "pl": "Klimat butikowego hotelu we własnym domu: przygaszone lampki, wino i brak pośpiechu.", "en": "Create boutique-hotel luxury at home: dim lamps, wine, and zero hurry." },
+"fire_water": { "pl": "Lustro w półmroku i powolne spojrzenia podniosą temperaturę w kilka sekund.", "en": "A dim mirror and lingering glances raise the temperature in seconds." },
+"earth_fire": { "pl": "Wybierz dla partnera stylizację na dzisiejszy wieczór i okaż mu pełny zachwyt.", "en": "Pick tonight’s outfit for your partner and let them feel your admiration." },
+"air_water": { "pl": "Zacznijcie wieczór od tajemniczego liścika wysłanego z drugiego pokoju.", "en": "Open the evening with a mysterious note sent from the next room." },
+"air_earth": { "pl": "Połączcie elegancję z luzem — dobry drink, świetna muzyka i zero formalności po północy.", "en": "Blend elegance with ease — great drinks, moody music, and zero rules after midnight." }
+}
+}
+],
+"signWhispers": {
+"aries": [
+{ "pl": "Twoja odwaga przyciąga jak magnes — przejmij dziś inicjatywę pierwszym pocałunkiem.", "en": "Your boldness is magnetic — take the lead with tonight’s very first kiss." },
+{ "pl": "Zwolnij o połowę tempo dotyku, a odkryjesz zupełnie nową głębię napięcia.", "en": "Cut your tempo in half tonight and discover a whole new layer of tension." },
+{ "pl": "Spontaniczna niespodzianka w środku tygodnia rozbroi Twoją połówkę w sekundę.", "en": "A spontaneous mid-week surprise will disarm your partner in a second." },
+{ "pl": "Wysłuchaj dziś partnera w ciszy — Twoja pełna uwaga to największy afrodyzjak.", "en": "Listen in quiet focus today — your undivided attention is pure magnetism." }
+],
+"taurus": [
+{ "pl": "Zadbaj o zmysłowe detale: ciepłe światło, zapach i miękka pościel zrobią magię.", "en": "Craft sensual details: warm light, scent, and soft sheets will work magic." },
+{ "pl": "Twój powolny, pewny dotyk daje partnerowi poczucie absolutnego oddania.", "en": "Your slow, assured touch gives your partner complete trust and surrender." },
+{ "pl": "Pozwól sobie na odrobinę nieplanowanego impulsu poza zwykłym schematem.", "en": "Allow one unplanned impulse outside your usual cozy routine." },
+{ "pl": "Wspólny deser lub wino przy świecy otworzą dzisiejszy wieczór idealnie.", "en": "Sharing wine or dessert by candlelight opens tonight effortlessly." }
+],
+"gemini": [
+{ "pl": "Twoje słowa potrafią rozpalić mocniej niż dotyk — wyślij dziś kuszący liścik.", "en": "Your words ignite faster than touch — send a tempting note today." },
+{ "pl": "Zamień dziś żarty na dwie minuty głębokiego, cichego spojrzenia w oczy.", "en": "Trade playful banter for two quiet minutes of unbroken eye contact." },
+{ "pl": "Zaproponuj wieczorem nową grę lub kartę, której jeszcze nie próbowaliście.", "en": "Suggest a fresh card or midnight game neither of you has tried yet." },
+{ "pl": "Cichy szept tuż przy uchu partnera wywoła dziś natychmiastowy dreszcz.", "en": "A low whisper right beside your partner’s ear will send an instant shiver." }
+],
+"cancer": [
+{ "pl": "Twoja czułość tworzy bezpieczny azyl — dziś pozwól też sobie być rozpieszczanym.", "en": "Your tenderness builds a safe haven — let yourself be pampered tonight too." },
+{ "pl": "Wypowiedz na głos jedno ciche pragnienie zamiast czekać, aż partner się domyśli.", "en": "Speak one quiet desire aloud instead of waiting for your partner to guess." },
+{ "pl": "Długie przytulenie w półmroku powie dziś więcej niż najdłuższa rozmowa.", "en": "A lingering embrace in twilight speaks louder than any conversation." },
+{ "pl": "Ciepła kąpiel lub wieczór pod jednym kocem idealnie naładują Twoją aurę.", "en": "A warm soak or an evening under one blanket recharges your aura completely." }
+],
+"leo": [
+{ "pl": "Twój blask przyciąga spojrzenia — podaruj dziś partnerowi szczery, gorący komplement.", "en": "Your glow turns heads — gift your partner an unfiltered, heated compliment." },
+{ "pl": "Zamiana ról w sypialni przyniesie Ci dziś zaskakująco wiele przyjemności.", "en": "Swapping roles in the bedroom brings surprising pleasure tonight." },
+{ "pl": "Wyreżyseruj wieczór jak kadr z filmu: muzyka, świece i zero pośpiechu.", "en": "Direct tonight like cinema: moody music, candles, and zero hurry." },
+{ "pl": "Twoja pewność siebie działa dziś jak iskra — zrób pierwszy krok po zmroku.", "en": "Your confidence acts like a spark — make the first move after dark." }
+],
+"virgo": [
+{ "pl": "Odłóż dziś perfekcjonizm na półkę — w półmroku liczy się wyłącznie chwila.", "en": "Leave perfectionism at the door — after dusk only the moment matters." },
+{ "pl": "Twoja dbałość o detale sprawi, że krótki masaż zamieni się w zmysłowy rytuał.", "en": "Your eye for detail turns a brief massage into a sensual ritual." },
+{ "pl": "Powiedz partnerowi jedną małą rzecz, którą ostatnio w nim podziwiasz.", "en": "Name one small detail you quietly admired in your partner this week." },
+{ "pl": "Oddaj na jeden wieczór pełne sterowanie partnerowi i po prostu odpocznij.", "en": "Hand full control to your partner for one night and simply surrender." }
+],
+"libra": [
+{ "pl": "Twoja elegancja i urok w tym tygodniu są nie do odparcia — zagraj spojrzeniem.", "en": "Your charm and grace are irresistible this week — play with eye contact." },
+{ "pl": "Wybierz muzykę i światło na dziś — nikt nie buduje klimatu tak dobrze jak Ty.", "en": "Curate tonight’s lighting and playlist — no one sets the mood like you." },
+{ "pl": "Zdecyduj dziś bez wahania, na co masz największą ochotę, i zdradź to partnerowi.", "en": "Decide without hesitation what you crave most tonight and whisper it." },
+{ "pl": "Romantyczny gest połączony z nutą tajemnicy da dziś piorunujący efekt.", "en": "A romantic gesture paired with mystery creates electric chemistry tonight." }
+],
+"scorpio": [
+{ "pl": "Twoja magnetyczna głębia sięga szczytu — jedno spojrzenie wystarczy za tysiąc słów.", "en": "Your magnetic depth peaks — one lingering gaze says a thousand words." },
+{ "pl": "Odsłoń przed partnerem odrobinę miękkości za swoją tajemniczą fasadą.", "en": "Reveal a glimpse of softness behind your mysterious allure tonight." },
+{ "pl": "Nocne gry z nutą czekania i ciszy to w tym tygodniu Twój absolutny żywioł.", "en": "Midnight games of patience and hush are your absolute element this week." },
+{ "pl": "Zostaw partnerowi krótki, intrygujący liścik z obietnicą na dzisiejszy wieczór.", "en": "Leave your partner a short, intriguing note promising a night to remember." }
+],
+"sagittarius": [
+{ "pl": "Wnieś do Waszego tygodnia powiew przygody — nowa randka lub nieoczywiste miejsce.", "en": "Bring fresh adventure this week — a surprise date or an unexpected spot." },
+{ "pl": "Twój śmiech rozbraja każde napięcie, a po nim łatwo przejść do gorącej bliskości.", "en": "Your laughter melts every wall and glides effortlessly into passion." },
+{ "pl": "Zatrzymaj się dziś na dłuższą chwilę przy jednym powolnym pocałunku.", "en": "Pause the rush tonight for one impossibly slow, breathless kiss." },
+{ "pl": "Zaplanujcie razem przy winie kolejną wspólną ucieczkę za miasto.", "en": "Over wine, dream up your next spontaneous escape out of town." }
+],
+"capricorn": [
+{ "pl": "Wyłącz dziś tryb obowiązków godzinę wcześniej — zasługujecie na noc bez zegarka.", "en": "Switch off duty mode an hour early — you both deserve a clock-free night." },
+{ "pl": "Pod Twoim opanowaniem kryje się ogromny żar — pozwól mu dziś wyjść na wierzch.", "en": "Beneath your calm lies intense fire — let it surface tonight." },
+{ "pl": "Konkretny, pewny gest bliskości powie partnerowi więcej niż długie obietnice.", "en": "One steady, claiming embrace says more than a hundred promises." },
+{ "pl": "Luksusowy wieczór w domu z dobrym winem i świecą będzie idealną nagrodą.", "en": "A refined night in with red wine and candlelight is the ultimate reward." }
+],
+"aquarius": [
+{ "pl": "Zaskocz partnera nieszablonowym pomysłem na wieczór — uwielbia Twoją kreatywność.", "en": "Surprise your partner with an unconventional evening idea — they adore your spark." },
+{ "pl": "Przenieś dziś uwagę ze świata myśli prosto na ciepło skóry i bliski dotyk.", "en": "Shift from the world of thoughts straight into warm skin and close touch." },
+{ "pl": "Wspólne odkrywanie nowych kart w Sypialni rozpali Waszą wyobraźnię.", "en": "Exploring fresh Bedroom cards together will ignite both of your minds." },
+{ "pl": "Krótka, nieoczekiwana wiadomość w ciągu dnia wywoła dziś szeroki uśmiech.", "en": "An unexpected midday message from you will spark an instant smile." }
+],
+"pisces": [
+{ "pl": "Twoja wyobraźnia w tym tygodniu tworzy czystą magię — podziel się nią po zmroku.", "en": "Your imagination weaves pure magic this week — share it after dusk." },
+{ "pl": "Muzyka, półmrok i powolny dotyk przeniosą Was dziś do własnego świata.", "en": "Soft music, twilight, and slow touch carry you both into another world." },
+{ "pl": "Nie bój się poprosić wprost o czułość, której dziś najbardziej potrzebujesz.", "en": "Don’t hesitate to ask openly for the exact tenderness you crave tonight." },
+{ "pl": "Czuły liścik napisany prosto z serca zostanie z partnerem na bardzo długo.", "en": "A heartfelt note written straight from emotion will linger for days." }
+]
+}
+}
